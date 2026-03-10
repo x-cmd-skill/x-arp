@@ -138,6 +138,5 @@ x arp --tsv | grep "eth0"
 
 ## Related
 
-- [Back to x-cmd Skill](../../SKILL.md)
 - [x-cmd arp module](https://x-cmd.com/mod/arp)
 - Native `arp(8)` manual page
